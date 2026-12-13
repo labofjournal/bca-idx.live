@@ -1,0 +1,6 @@
+{
+  "name": "BCA IDX",
+  "description": "Live stock market monitor for PT Bank Central Asia Tbk (BBCA.JK) and IDX equities powered by real-time Yahoo Finance data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
